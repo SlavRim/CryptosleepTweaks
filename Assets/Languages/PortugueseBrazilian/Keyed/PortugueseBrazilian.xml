@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>Carregar</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>Escolha um cadáver, uma pessoa ou um animal caído, ou um colono acordado ou um animal domesticado para colocar nesta cápsula criogênica. Cadáveres e corpos caídos são marcados para carregamento e um carregador os leva; colonos acordados e animais domesticados entram sozinhos. Só cabem corpos de até tamanho humano. Lá dentro nada envelhece, passa fome ou apodrece.</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>A cápsula está ocupada.</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0} não consegue chegar à cápsula.</CryptosleepTweaks_CannotReach>
+</LanguageData>

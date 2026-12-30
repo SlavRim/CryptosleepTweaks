@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>Załaduj</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>Wybierz zwłoki, powaloną osobę lub zwierzę albo przytomnego kolonistę lub oswojone zwierzę, które trafi do tej kapsuły kriogenicznej. Zwłoki i powalonych oznacza się do załadunku, a tragarz je zanosi; przytomni koloniści i oswojone zwierzęta wchodzą sami. Mieszczą się tylko ciała nie większe od człowieka. W środku nic się nie starzeje, nie głodnieje i nie gnije.</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>Kapsuła jest zajęta.</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0} nie może dotrzeć do kapsuły.</CryptosleepTweaks_CannotReach>
+</LanguageData>

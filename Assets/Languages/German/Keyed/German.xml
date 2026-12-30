@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>Einladen</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>Wähle eine Leiche, eine kampfunfähige Person oder ein kampfunfähiges Tier oder einen wachen Kolonisten oder ein zahmes Tier für diesen Kryoschlafsarg. Leichen und Kampfunfähige werden zum Einladen markiert und von einem Träger hineingetragen; wache Kolonisten und zahme Tiere gehen selbst hinein. Nur Körper bis Menschengröße passen hinein. Darin altert, hungert und verwest nichts.</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>Der Sarg ist belegt.</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0} kann den Sarg nicht erreichen.</CryptosleepTweaks_CannotReach>
+</LanguageData>

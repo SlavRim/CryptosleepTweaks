@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<DesignationDef>
+		<defName>CryptosleepTweaks_LoadIntoCasket</defName>
+		<texturePath>Designations/Haul</texturePath>
+		<targetType>Thing</targetType>
+	</DesignationDef>
+</Defs>

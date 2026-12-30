@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>Завантажити</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>Оберіть труп, знерухомлену людину чи тварину, або колоніста при тямі чи свійську тварину, щоб помістити в цей кріосаркофаг. Трупи та знерухомлених позначають для завантаження, і їх відносить носій; колоністи при тямі та свійські тварини заходять самі. Вміщуються лише тіла не більші за людину. Усередині ніщо не старіє, не голодує і не гниє.</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>Саркофаг зайнятий.</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0} не може дістатися до саркофага.</CryptosleepTweaks_CannotReach>
+</LanguageData>

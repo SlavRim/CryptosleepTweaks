@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>装入</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>选择一具尸体、一个倒地的人或动物，或一名清醒的殖民者或驯服动物，放入这个冬眠舱。尸体和倒地者会被标记为待装入，由搬运者搬进去；清醒的殖民者和驯服动物会自己走进去。只能放入不大于人类体型的身体。舱内的一切都不会衰老、饥饿或腐烂。</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>冬眠舱已被占用。</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0}无法到达冬眠舱。</CryptosleepTweaks_CannotReach>
+</LanguageData>

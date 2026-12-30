@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>Carica</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>Scegli un cadavere, una persona o un animale a terra, oppure un colono sveglio o un animale domestico da mettere in questa capsula criogenica. Cadaveri e corpi a terra vengono segnati per il carico e un trasportatore li porta dentro; coloni svegli e animali domestici entrano da soli. Entrano solo corpi fino alla taglia umana. All'interno nulla invecchia, ha fame o marcisce.</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>La capsula è occupata.</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0} non può raggiungere la capsula.</CryptosleepTweaks_CannotReach>
+</LanguageData>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>Загрузить</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>Выберите труп, недееспособного человека или животное, либо бодрствующего колониста или ручное животное, чтобы поместить в этот криптосаркофаг. Трупы и недееспособных отмечают для загрузки, и их относит носильщик; бодрствующие колонисты и ручные животные заходят сами. Помещаются только тела не крупнее человека. Внутри ничто не стареет, не голодает и не гниёт.</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>Саркофаг занят.</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0} не может добраться до саркофага.</CryptosleepTweaks_CannotReach>
+</LanguageData>

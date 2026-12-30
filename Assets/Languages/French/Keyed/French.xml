@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>Charger</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>Choisissez un cadavre, une personne ou un animal à terre, ou un colon éveillé ou un animal apprivoisé à placer dans ce caisson cryogénique. Les cadavres et les corps à terre sont marqués pour le chargement et un transporteur les y porte ; les colons éveillés et les animaux apprivoisés y entrent d'eux-mêmes. Seuls les corps de taille humaine ou plus petits y tiennent. À l'intérieur, rien ne vieillit, n'a faim ni ne pourrit.</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>Le caisson est occupé.</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0} ne peut pas atteindre le caisson.</CryptosleepTweaks_CannotReach>
+</LanguageData>

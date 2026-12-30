@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>Load</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>Choose a corpse, a downed person or animal, or one of your awake colonists or tame animals to put into this cryptosleep casket. Corpses and downed bodies are marked for loading, and a hauler carries them in; awake colonists and tame animals walk in by themselves. Only bodies up to human size fit. Nothing ages, starves or rots inside.</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>The casket is occupied.</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0} cannot reach the casket.</CryptosleepTweaks_CannotReach>
+</LanguageData>

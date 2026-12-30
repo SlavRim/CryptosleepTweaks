@@ -1,0 +1,15 @@
+<Project Sdk="SlavRim.ModSdk">
+
+	<PropertyGroup>
+		<ModName>CryptosleepTweaks</ModName>
+		<RootNamespace>CryptosleepTweaks</RootNamespace>
+		<PackageId>Sl4vP0weR.CryptosleepTweaks</PackageId>
+		<Harmony>true</Harmony>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Using Include="HarmonyLib" />
+		<Using Include="JetBrains.Annotations" />
+	</ItemGroup>
+
+</Project>

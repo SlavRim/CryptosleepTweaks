@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>Meter</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>Elige un cadáver, una persona o un animal abatido, o un colono despierto o un animal domesticado para meterlo en este sarcófago criogénico. Los cadáveres y los cuerpos abatidos se marcan para meterlos y un porteador los lleva; los colonos despiertos y los animales domesticados entran por sí mismos. Solo caben cuerpos de tamaño humano o menor. Dentro nada envejece, pasa hambre ni se pudre.</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>El sarcófago está ocupado.</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0} no puede llegar al sarcófago.</CryptosleepTweaks_CannotReach>
+</LanguageData>

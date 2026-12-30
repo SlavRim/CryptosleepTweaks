@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>収容</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>このコールドスリープ・カプセルに入れる死体、倒れた人や動物、または起きている入植者か飼いならされた動物を選びます。死体と倒れた者は収容対象に指定され、運搬係が運び込みます。起きている入植者と飼いならされた動物は自分で入ります。人間以下の大きさの体しか入りません。中では何も老化せず、空腹にならず、腐敗しません。</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>カプセルは使用中です。</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0}はカプセルにたどり着けません。</CryptosleepTweaks_CannotReach>
+</LanguageData>

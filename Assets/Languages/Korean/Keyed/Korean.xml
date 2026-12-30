@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CryptosleepTweaks_LoadCasket>넣기</CryptosleepTweaks_LoadCasket>
+  <CryptosleepTweaks_LoadCasketDesc>이 냉동수면관에 넣을 시체, 쓰러진 사람이나 동물, 또는 깨어 있는 정착민이나 길들인 동물을 고릅니다. 시체와 쓰러진 몸은 넣기로 지정되어 운반하는 정착민이 옮겨 넣고, 깨어 있는 정착민과 길들인 동물은 스스로 들어갑니다. 사람 크기 이하의 몸만 들어갑니다. 안에서는 아무것도 늙거나 굶주리거나 썩지 않습니다.</CryptosleepTweaks_LoadCasketDesc>
+  <CryptosleepTweaks_CasketOccupied>냉동수면관이 사용 중입니다.</CryptosleepTweaks_CasketOccupied>
+  <CryptosleepTweaks_CannotReach>{0}이(가) 냉동수면관에 갈 수 없습니다.</CryptosleepTweaks_CannotReach>
+</LanguageData>
